@@ -147,6 +147,7 @@ langchain 其他语言的移植版本.
 - [Mona](https://github.com/monalabs/mona-openai) ![GitHub Repo stars](https://img.shields.io/github/stars/monalabs/mona-openai?style=social): 实时监控我们的openai使用情况
 - [Openllmetry](https://github.com/traceloop/openllmetry) ![GitHub Repo stars](https://img.shields.io/github/stars/traceloop/openllmetry?style=social): 一个基于OpenTelemetry 的llm应用探测系统
 - [MindsDB](https://docs.mindsdb.com/integrations/ai-engines/langchain): 如何更容易地部署，微调模型.
+- [TestMu Embody](https://www.testmuai.com/embody/): 托管的智能体沙箱，代理通过 MCP 按分钟租用真实手机、Mac 和 Linux 桌面，可接入 LangChain 的 MCP 适配器使用
 
 ## 开源项目
 
