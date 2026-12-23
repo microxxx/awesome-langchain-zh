@@ -357,7 +357,7 @@ langchain 其他语言的移植版本.
 - [Llmware](https://github.com/llmware-ai/llmware) ![GitHub Repo stars](https://img.shields.io/github/stars/llmware-ai/llmware?style=social): 企业级的LLM开发框架，模型微调的工具。
 - [Pipecat](https://github.com/pipecat-ai/pipecat) ![GitHub Repo stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social): 语音和多模态对话AI的开源框架.
 - [Phidata](https://github.com/phidatahq/phidata) ![GitHub Repo stars](https://img.shields.io/github/stars/phidatahq/phidata?style=social): 一个构建AI助手的工具
-
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) ![GitHub Repo stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social): 开源自托管 AI API 网关 / Token 中转站系统，Go + React，MIT 协议，兼容 OpenAI 与 Anthropic 并支持跨协议转换，提供多上游密钥池与自动故障转移、限流和预付用量计费。
 
 ## 补充
 
